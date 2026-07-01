@@ -53,7 +53,7 @@ Look for:
 3. ⚡ Performance problems — inefficient loops, unnecessary allocations
 4. 📐 Edge cases — unhandled inputs, race conditions
 5. ✅ Best practices — naming, structure, readability
-
+#comment on each issue you find, providing line references and suggestions for improvement. If the code is clean, provide a positive summary.
 Code diff:
 {diff_chunk}
 
